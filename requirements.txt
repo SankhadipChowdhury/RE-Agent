@@ -1,0 +1,10 @@
+langgraph
+langchain
+langchain_groq
+langchain-core
+pydantic
+typing_extensions
+pwntools
+angr
+python-dotenv
+pyghidra
